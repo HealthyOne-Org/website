@@ -110,13 +110,31 @@
   "done": "2026-11-30"
  },
  {
-  "slug": "mounjaro-food-list-2026",
+  "slug": "zepbound-food-list-2026",
   "lane": "refresh",
-  "keyword": "mounjaro food list",
-  "topic": "Refresh (update in place): Mounjaro Food List 2026: What to Eat & Avoid",
-  "angle": "Update this food list to further emphasize protein and fiber, include more practical portion sizes for reduced appetite, and link to mounjaro-meal-plan-2026 and glp1-protein-foods-list-2026. Add a short 'next step' section linking to natural-first and bridge posts. Keep the post's GLP-1 topic and title (Direction 2026-11-11); add a short 'next step' section linking to the natural-first and bridge posts. Last 28 days: 46 visitors, 0 app taps.",
+  "keyword": "zepbound food list",
+  "topic": "Refresh (update in place): Zepbound Food List 2026: What to Eat on Tirzepatide",
+  "angle": "Update this food list to further emphasize protein and fiber content, include more practical portion size guidance for reduced appetite, and link to newer, relevant posts like /blog/zepbound-meal-plan-2026 and /blog/glp1-protein-foods-list-2026. Keep the post's GLP-1 topic and title (Direction 2026-11-11); add a short 'next step' section linking to the natural-first and bridge posts. Last 28 days: 185 visitors, 3 app taps.",
   "source": "learner",
-  "image_from": "mounjaro-food-list-2026"
+  "image_from": "zepbound-food-list-2026"
+ },
+ {
+  "slug": "glp1-holiday-eating-2026",
+  "lane": "glp1",
+  "keyword": "holiday eating on glp-1",
+  "topic": "Holiday eating on a GLP-1 (Ozempic, Wegovy, Mounjaro, Zepbound): what to put on your plate at Christmas and New Year parties",
+  "angle": "Small appetite + rich party food: a plate order (protein first), 10 party foods that sit well with portions and protein grams, what to skip or keep tiny (fried, very sweet, alcohol), how to handle 'just eat more' pressure, a simple plan for the day after. Food and portions only: no dosing, no 'which drug is better or safer', no telehealth or compounded offers; one clear 'talk to your doctor or prescriber' line. Copy the shape of /blog/zepbound-food-list-2026 (tiered list with protein grams, what to skip, 4 search-style FAQs) and link to it plus 2 related GLP-1 posts.",
+  "image_from": "healthy-thanksgiving-plate-2026",
+  "source": "direction-2026-11-30"
+ },
+ {
+  "slug": "foods-to-avoid-on-zepbound-2026",
+  "lane": "glp1",
+  "keyword": "foods to avoid on zepbound",
+  "topic": "Foods to avoid on Zepbound (and what to eat instead)",
+  "angle": "The foods that most often cause nausea, reflux, bloating or a heavy stomach on tirzepatide (greasy, fried, very sweet, carbonated, large portions, alcohol), each with a better swap and protein grams. Searchers also ask 'can you eat cheese on Zepbound' and 'can you drink coffee on Zepbound': answer those in FAQs. Food and portions only: no dosing, no 'which drug is better or safer', no telehealth or compounded offers; one clear 'talk to your doctor or prescriber' line. Copy the shape of /blog/zepbound-food-list-2026 (tiered list with protein grams, what to skip, 4 search-style FAQs) and link to it plus 2 related GLP-1 posts.",
+  "image_from": "zepbound-food-list-2026",
+  "source": "direction-2026-11-30"
  },
  {
   "slug": "wegovy-food-list-2026",
@@ -128,14 +146,65 @@
   "image_from": "wegovy-food-list-2026"
  },
  {
-  "slug": "how-to-track-protein-intake-2026",
+  "slug": "high-protein-meal-plan-for-weight-loss-2026",
   "lane": "eating",
-  "keyword": "how to track protein intake",
-  "topic": "How to track protein intake for muscle and satiety without counting calories",
-  "angle": "Explain why tracking protein is important (satiety, muscle), simple methods (palm-size portions), and how a photo/voice tracker like HealthyOne simplifies it. Focus on the benefits of tracking for protein goals. Include a clear call to action for the HealthyOne app.",
-  "image_from": "best-photo-food-tracker-app-2026",
+  "keyword": "high protein meal plan for weight loss",
+  "topic": "A 7-day high-protein meal plan for weight loss (100–120 g a day, simple groceries)",
+  "angle": "Each day with breakfast, lunch, snack and dinner plus protein grams and rough calories, repeated ingredients, a grocery list, swaps for vegetarians, and how to size protein for your body (general ranges, ask a dietitian for medical diets or kidney disease). Natural-first per scripts/CONTENT_GUIDELINES.md; don't name GLP-1 drugs in the title.",
+  "image_from": "glp1-7-day-meal-plan-2026"
+ },
+ {
+  "slug": "zepbound-grocery-list-2026",
+  "lane": "glp1",
+  "keyword": "zepbound grocery list",
+  "topic": "Zepbound grocery list: a printable week of protein-first, easy-on-the-stomach groceries",
+  "angle": "A store-aisle list (protein, produce, dairy, pantry, freezer) for small appetites on tirzepatide, with protein grams per serving and a rough weekly amount for one person; 5 no-cook meals built from the list. Food and portions only: no dosing, no 'which drug is better or safer', no telehealth or compounded offers; one clear 'talk to your doctor or prescriber' line. Copy the shape of /blog/zepbound-food-list-2026 (tiered list with protein grams, what to skip, 4 search-style FAQs) and link to it plus 2 related GLP-1 posts.",
+  "image_from": "zepbound-food-list-2026",
+  "source": "direction-2026-11-30"
+ },
+ {
+  "slug": "foods-to-avoid-on-wegovy-2026",
+  "lane": "glp1",
+  "keyword": "foods to avoid on wegovy",
+  "topic": "Foods to avoid on Wegovy (and what to eat instead)",
+  "angle": "The foods that most often make semaglutide side effects worse (greasy, fried, very sweet, fizzy drinks, big portions, alcohol), each with a swap and protein grams; FAQs on coffee, cheese, bread and eating late. Food and portions only: no dosing, no 'which drug is better or safer', no telehealth or compounded offers; one clear 'talk to your doctor or prescriber' line. Copy the shape of /blog/zepbound-food-list-2026 (tiered list with protein grams, what to skip, 4 search-style FAQs) and link to it plus 2 related GLP-1 posts.",
+  "image_from": "wegovy-food-list-2026",
+  "source": "direction-2026-11-30"
+ },
+ {
+  "slug": "mounjaro-food-list-2026",
+  "lane": "refresh",
+  "keyword": "mounjaro food list",
+  "topic": "Refresh (update in place): Mounjaro Food List 2026: What to Eat & Avoid",
+  "angle": "Update this food list to further emphasize protein and fiber, include more practical portion sizes for reduced appetite, and link to mounjaro-meal-plan-2026 and glp1-protein-foods-list-2026. Add a short 'next step' section linking to natural-first and bridge posts. Keep the post's GLP-1 topic and title (Direction 2026-11-11); add a short 'next step' section linking to the natural-first and bridge posts. Last 28 days: 46 visitors, 0 app taps.",
   "source": "learner",
-  "sibling_of": "best-intermittent-fasting-app-2026"
+  "image_from": "mounjaro-food-list-2026"
+ },
+ {
+  "slug": "how-to-eat-healthy-at-christmas-parties-2026",
+  "lane": "eating",
+  "keyword": "how to eat healthy at christmas parties",
+  "topic": "How to eat healthy at Christmas parties: what to pick at the buffet, the bar and the dessert table",
+  "angle": "Eat a protein snack before you go, a buffet ranking with portions (shrimp cocktail, turkey, veggie tray first; dips and pastries small), drink swaps, one dessert you love, how to say no politely, the next-morning plan. Natural-first per scripts/CONTENT_GUIDELINES.md; don't name GLP-1 drugs in the title.",
+  "image_from": "glp1-eating-out-guide-2026"
+ },
+ {
+  "slug": "wegovy-grocery-list-2026",
+  "lane": "glp1",
+  "keyword": "wegovy grocery list",
+  "topic": "Wegovy grocery list: a printable week of protein-first, gentle groceries",
+  "angle": "A store-aisle list for small appetites on semaglutide, with protein grams per serving; 5 easy meals from the list; a short 'on a bad nausea day' mini-list. Food and portions only: no dosing, no 'which drug is better or safer', no telehealth or compounded offers; one clear 'talk to your doctor or prescriber' line. Copy the shape of /blog/zepbound-food-list-2026 (tiered list with protein grams, what to skip, 4 search-style FAQs) and link to it plus 2 related GLP-1 posts.",
+  "image_from": "wegovy-food-list-2026",
+  "source": "direction-2026-11-30"
+ },
+ {
+  "slug": "foods-to-avoid-on-mounjaro-2026",
+  "lane": "glp1",
+  "keyword": "foods to avoid on mounjaro",
+  "topic": "Foods to avoid on Mounjaro (and what to eat instead)",
+  "angle": "Foods that tend to worsen tirzepatide side effects, each with a swap and protein grams; for people with type 2 diabetes, a note to follow their care team's carb advice. Food and portions only: no dosing, no 'which drug is better or safer', no telehealth or compounded offers; one clear 'talk to your doctor or prescriber' line. Copy the shape of /blog/zepbound-food-list-2026 (tiered list with protein grams, what to skip, 4 search-style FAQs) and link to it plus 2 related GLP-1 posts.",
+  "image_from": "mounjaro-food-list-2026",
+  "source": "direction-2026-11-30"
  },
  {
   "slug": "managing-appetite-on-glp1-2026",
@@ -148,13 +217,23 @@
   "sibling_of": "zepbound-food-list-2026"
  },
  {
-  "slug": "zepbound-food-list-2026",
-  "lane": "refresh",
-  "keyword": "zepbound food list",
-  "topic": "Refresh (update in place): Zepbound Food List 2026: What to Eat on Tirzepatide",
-  "angle": "Update this food list to further emphasize protein and fiber content, include more practical portion size guidance for reduced appetite, and link to newer, relevant posts like /blog/zepbound-meal-plan-2026 and /blog/glp1-protein-foods-list-2026. Keep the post's GLP-1 topic and title (Direction 2026-11-11); add a short 'next step' section linking to the natural-first and bridge posts. Last 28 days: 185 visitors, 3 app taps.",
+  "slug": "glp1-dinner-ideas-2026",
+  "lane": "glp1",
+  "keyword": "glp-1 dinner ideas",
+  "topic": "GLP-1 dinner ideas: 15 small, high-protein dinners that are easy on the stomach",
+  "angle": "15 dinners in three tiers (10-minute, sheet-pan, make-ahead), each with a small-plate portion and protein grams; what to skip at night (heavy, greasy, late big meals). Food and portions only: no dosing, no 'which drug is better or safer', no telehealth or compounded offers; one clear 'talk to your doctor or prescriber' line. Copy the shape of /blog/zepbound-food-list-2026 (tiered list with protein grams, what to skip, 4 search-style FAQs) and link to it plus 2 related GLP-1 posts.",
+  "image_from": "glp1-eating-out-guide-2026",
+  "source": "direction-2026-11-30"
+ },
+ {
+  "slug": "how-to-track-protein-intake-2026",
+  "lane": "eating",
+  "keyword": "how to track protein intake",
+  "topic": "How to track protein intake for muscle and satiety without counting calories",
+  "angle": "Explain why tracking protein is important (satiety, muscle), simple methods (palm-size portions), and how a photo/voice tracker like HealthyOne simplifies it. Focus on the benefits of tracking for protein goals. Include a clear call to action for the HealthyOne app.",
+  "image_from": "best-photo-food-tracker-app-2026",
   "source": "learner",
-  "image_from": "zepbound-food-list-2026"
+  "sibling_of": "best-intermittent-fasting-app-2026"
  },
  {
   "slug": "health-news-1",
@@ -171,14 +250,6 @@
   "topic": "How to stop sugar cravings at night: 12 habits that work without willpower",
   "angle": "Protein at breakfast and dinner, a fiber-rich dinner, not under-eating during the day, a planned evening snack list with portions (Greek yogurt + berries, apple + peanut butter), sleep and stress, keeping sweets out of sight, brushing teeth as an end-of-eating cue; well-established effects only, no supplements. Natural-first per scripts/CONTENT_GUIDELINES.md; don't name GLP-1 drugs in the title.",
   "image_from": "glp1-snacks-2026"
- },
- {
-  "slug": "high-protein-meal-plan-for-weight-loss-2026",
-  "lane": "eating",
-  "keyword": "high protein meal plan for weight loss",
-  "topic": "A 7-day high-protein meal plan for weight loss (100–120 g a day, simple groceries)",
-  "angle": "Each day with breakfast, lunch, snack and dinner plus protein grams and rough calories, repeated ingredients, a grocery list, swaps for vegetarians, and how to size protein for your body (general ranges, ask a dietitian for medical diets or kidney disease). Natural-first per scripts/CONTENT_GUIDELINES.md; don't name GLP-1 drugs in the title.",
-  "image_from": "glp1-7-day-meal-plan-2026"
  },
  {
   "slug": "health-news-2",
@@ -243,14 +314,6 @@
   "topic": "Sleep and weight loss: how short sleep drives hunger, and a 7-night reset",
   "angle": "What is well established (short sleep raises hunger and cravings and lowers activity the next day), the 7+ hours adult guideline, a bedtime routine, caffeine and alcohol timing, late-night eating, when to see a doctor (snoring, sleep apnea signs). No supplements or melatonin advice. Natural-first per scripts/CONTENT_GUIDELINES.md; don't name GLP-1 drugs in the title.",
   "image_from": "how-to-never-restart-your-health-2026"
- },
- {
-  "slug": "how-to-eat-healthy-at-christmas-parties-2026",
-  "lane": "eating",
-  "keyword": "how to eat healthy at christmas parties",
-  "topic": "How to eat healthy at Christmas parties: what to pick at the buffet, the bar and the dessert table",
-  "angle": "Eat a protein snack before you go, a buffet ranking with portions (shrimp cocktail, turkey, veggie tray first; dips and pastries small), drink swaps, one dessert you love, how to say no politely, the next-morning plan. Natural-first per scripts/CONTENT_GUIDELINES.md; don't name GLP-1 drugs in the title.",
-  "image_from": "glp1-eating-out-guide-2026"
  },
  {
   "slug": "health-news-5",

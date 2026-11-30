@@ -16,8 +16,32 @@ A refresh entry's slug is an EXISTING post that is winning but getting old. It i
 - Bump `dateModified` in the JSON-LD to today, and the post's `<lastmod>` in `sitemap.xml`.
 - Mark the entry `done` like any other. Commit message: `Blog refresh: <title>`.
 - The Monday `blog_weekly.py` skips refresh entries; the Tue/Fri publisher does them.
-- HealthyOne: on an old GLP-1 post keep its topic and title (the DIRECTION section still applies); refresh facts and add a short next-step section linking to natural-first and bridge posts.
+- HealthyOne: on an old GLP-1 post keep its topic and title; refresh facts and link to the newer GLP-1 eating posts (DIRECTION 2026-11-30).
 
+
+## DIRECTION 2026-11-30 (Chris) — GLP-1 eating posts are back. Wins over the 11-11 section below where they conflict
+
+Why: almost all of the blog's search readers come from three drug-specific food lists (Zepbound, Wegovy,
+Mounjaro). The natural-first posts written since 11-11 brought almost none (about 1–5 search visitors a
+week in total). On 11-20 Chris also put doctor-guided GLP-1 back in HealthyOne's message. On 11-30 he
+asked to switch back to the kinds of posts that got readers.
+
+- **New lane `glp1`: eating on a GLP-1, with a doctor in your corner.** Food lists, grocery lists, meal and
+  dinner ideas, "foods to avoid", "what to eat when…", for a named drug or for GLP-1s in general. About
+  **3 new posts in 5** are `glp1`. The other lanes (`eating`, `movement`, `appetite`, `bridge`) stay as below.
+- **Titles:** in `glp1` posts, name the drug the way people search ("Foods to Avoid on Zepbound…",
+  "Wegovy Grocery List…"). The 11-11 title rule (drug names only in bridge posts) still applies to the
+  other lanes.
+- **Shape:** copy `/blog/zepbound-food-list-2026` (the top post): a tiered list with portions and protein
+  grams, a "what to skip" section, 4 FAQs phrased as searches ("Can you eat cheese on Zepbound?"),
+  3 internal links to the other GLP-1 posts.
+- **Still never:** dosing, starting/stopping/changing a medication (always "talk to your doctor or
+  prescriber"), which drug is better or safer, "safe GLP-1" or "no side effects", compounded GLP-1s,
+  telehealth or prescription affiliate cards, supplement-as-drug claims.
+- **CTA:** `glp1` posts may mention HealthyOne's GLP-1 mode.
+- **Old GLP-1 winners:** refresh them in place (refresh entries), keeping URL, title and shape.
+- **Schedule (one post a day, Mon–Fri):** Mon = `blog_weekly.py` from the queue; Tue/Thu = TikTok companion
+  post; Wed/Fri = the Claude publisher from the queue. So the queue (mostly `glp1`) gets 3 days a week.
 
 ## DIRECTION 2026-11-11 (Chris) — overrides the publisher task's instructions where they conflict
 
@@ -129,7 +153,7 @@ Verify production with `curl -s -o /dev/null -w "%{http_code}"`, not
 
 ## Editorial standard (what the winners have in common)
 - Title = the search phrase + the format + "(2026)", 55–70 chars. (Since
-  2026-11-11 drug names only in bridge posts; see the DIRECTION section.)
+  2026-11-30 drug names only in glp1 and bridge posts; see the DIRECTION sections.)
 - 1,300–1,800 words. Numbered or tiered lists with protein grams per item.
   A "what to avoid" section. A short "why a printed list isn't enough" bridge
   into HealthyOne, never a hard sell.

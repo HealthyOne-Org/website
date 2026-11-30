@@ -5,7 +5,7 @@ spread from Healthy Money (8:31) and Healthy Faith (8:41). Working directory: `~
 `HealthyOne-Org/website` (main deploys to Vercel). One run = at most one post. Chris is not present.
 
 Read these in full before writing. **They win over anything below:**
-`scripts/BLOG_PIPELINE.md` (its DIRECTION 2026-11-11 section: natural-first, four lanes, drug-name rule),
+`scripts/BLOG_PIPELINE.md` (its DIRECTION 2026-11-30 section: the glp1 lane is back, about 3 posts in 5; then the 2026-11-11 section for the other lanes),
 `scripts/CONTENT_GUIDELINES.md`, and `scripts/WHAT_WORKS.md` (rewritten every Sunday by blog_learner.py).
 
 Report facts only; never say a post is live unless the production check returned 200. Convert dates with

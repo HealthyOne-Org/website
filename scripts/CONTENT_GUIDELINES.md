@@ -1,26 +1,30 @@
 # HealthyOne content guidelines
 
-Version 1, 2026-11-11. One page. Every HealthyOne blog post, written by a
+Version 2, 2026-11-30 (adds the GLP-1 eating lane). Version 1, 2026-11-11. One page. Every HealthyOne blog post, written by a
 person or by a script, follows these rules. Our health advisors approve this
 page once; after that, a post only carries a "reviewed by" line when that
 advisor has read that post and said OK.
 
 ## What we stand for
 HealthyOne helps people get healthier with food, movement, sleep and steady
-habits. We meet people who use weight-loss medication where they are, but we
-lead with natural, everyday changes that anyone can keep doing for life.
+habits. Many of our readers are on a GLP-1 medication: we help them eat well
+on it, with their doctor in their corner, and we show everyone the everyday
+changes they can keep doing for life.
 
-## The four kinds of posts (lanes)
-1. **Eating for natural weight loss.** Whole-food meal plans, high-protein and
+## The five kinds of posts (lanes)
+1. **Eating on a GLP-1 (`glp1`, about 3 posts in 5).** Food lists, grocery
+   lists, meal ideas and foods to avoid for people on Ozempic, Wegovy,
+   Mounjaro, Zepbound or another GLP-1. Drug names may appear in the title
+   and body. Food and portions only, never dosing or which drug to choose.
+2. **Eating for natural weight loss.** Whole-food meal plans, high-protein and
    high-fiber food lists, grocery lists, cooking basics, eating out, holidays.
-2. **Movement.** Walking plans, beginner strength training at home, keeping
+3. **Movement.** Walking plans, beginner strength training at home, keeping
    muscle while losing weight.
-3. **Appetite and cravings without medication.** Protein, fiber, sleep, stress
+4. **Appetite and cravings without medication.** Protein, fiber, sleep, stress
    and meal timing. Only effects that are well established.
-4. **Life after GLP-1 (the bridge).** Keeping weight off without medication,
-   and habits to build while on it. At most about 1 post in 5. This is the
-   only lane where drug names (Ozempic, Wegovy, Mounjaro, Zepbound and others)
-   may appear, in the title or anywhere else.
+5. **Life after GLP-1 (the bridge).** Keeping weight off without medication,
+   and habits to build while on it. At most about 1 post in 5. Drug names may
+   appear here and in the `glp1` lane, nowhere else.
 
 ## Medication: how we talk about it
 - We never tell anyone to start, stop, skip, lower or change a medication.
@@ -29,7 +33,10 @@ lead with natural, everyday changes that anyone can keep doing for life.
 - We don't attack medication or the people who use it. We say what food,
   movement and sleep can do, and leave the medical decision to them and
   their doctor.
-- We don't promote prescription services or telehealth companies.
+- We don't promote prescription services, telehealth companies or
+  compounded GLP-1s.
+- We never call a GLP-1 "safe", say it has "no side effects", or rank one
+  drug as safer or better. Which drug fits someone is their doctor's call.
 
 ## What we never claim
 - No "cures", "guaranteed results", "melts fat", "detox" or "cleanse".
