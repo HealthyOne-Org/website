@@ -78,6 +78,10 @@ publisher" task's own instructions, or anything lower in this file, say
   `"diet_direct": [handle, ...]` in a post JSON to choose, or `[]` for none
   (use `[]` on movement-only and pregnancy posts). Never write product claims
   beyond the blurbs there, and never mention Diet Direct in body text.
+  **Placement (Chris 12-11):** the card sits near the top, right before the 2nd `<h2>` of the
+  body (`blog_publish.place_dd`), NOT at the bottom, and GLP-1 posts add a one-line link to
+  the WonderSlim bar review. Blog refreshes must keep the `<!-- ho-dd -->` block where it is;
+  `python3 -I scripts/add_partner_cards.py` re-places it if it drifts.
   Older posts got the card via `scripts/add_partner_cards.py` (re-run safe).
 - **Existing GLP-1 posts stay live and unchanged** (they bring most readers).
   Link to them from bridge posts; don't rewrite or delete them.

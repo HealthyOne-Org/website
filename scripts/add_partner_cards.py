@@ -4,8 +4,8 @@
 New posts get it from blog_publish.py ({{AFFILIATE}}). Older posts were built in several layouts,
 so this inserts the same card (blog_publish.diet_direct_html) straight into blog/<slug>.html for
 every slug in affiliate_products.json partners.diet_direct.post_picks:
-  * replaces an existing <!-- ho-dd --> ... <!-- /ho-dd --> block (re-run safe), else
-  * goes right before <h2>The Bottom Line</h2>, else before the main <div class="cta-box">.
+  * removes any existing <!-- ho-dd --> block and re-inserts it near the top (bp.place_dd:
+    before the 2nd <h2>, i.e. after the first/protein section).
 It also adds the PostHog affiliate click tracker (ho-aff-track) to posts that lack it.
 Nothing else in the page changes.
 
@@ -45,19 +45,7 @@ def main() -> int:
         if not card:
             print("  no picks")
             continue
-        block = re.compile(r"[ \t]*" + re.escape(bp.DD_START) + r".*?" + re.escape(bp.DD_END) + r"\n?", re.S)
-        if block.search(html):
-            new = block.sub(lambda m: card, html, count=1)
-        elif "<h2>The Bottom Line</h2>" in html:
-            i = html.index("<h2>The Bottom Line</h2>")
-            i = html.rfind("\n", 0, i) + 1
-            new = html[:i] + card + "\n" + html[i:]
-        else:
-            m = re.search(r'^[ \t]*<div class="cta-box">', html, re.M)
-            if not m:
-                print("  !! no anchor, skipped")
-                continue
-            new = html[:m.start()] + card + "\n" + html[m.start():]
+        new = bp.place_dd(html, card)
         if "ho-aff-track" not in new:
             new = new.replace("</body>", f"    {TRACKER}\n</body>", 1)
             print("  + click tracker")

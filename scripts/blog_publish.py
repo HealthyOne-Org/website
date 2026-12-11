@@ -86,6 +86,29 @@ def img_tag(slug: str, kind: str, title: str, cls: str) -> str:
 
 
 DD_START, DD_END = "<!-- ho-dd -->", "<!-- /ho-dd -->"
+WS_REVIEW_URL = "/blog/wonderslim-protein-fiber-bar-review-2026"
+
+
+def place_dd(html: str, card: str) -> str:
+    """Put the Diet Direct card near the top: right before the 2nd <h2> of the article body
+    (after the first section, which is the protein section on GLP-1 posts). Re-run safe: removes
+    any existing ho-dd block first. Falls back to just before The Bottom Line."""
+    block = re.compile(r"[ \t]*" + re.escape(DD_START) + r".*?" + re.escape(DD_END) + r"\n?", re.S)
+    html = block.sub("", html, count=1)
+    start = html.find('<div class="img-credit">')
+    start = start if start >= 0 else 0
+    h2s = [m.start() for m in re.finditer(r"<h2[ >]", html[start:])]
+    if len(h2s) >= 2:
+        i = start + h2s[1]
+    elif "<h2>The Bottom Line</h2>" in html:
+        i = html.index("<h2>The Bottom Line</h2>")
+    else:
+        m = re.search(r'^[ \t]*<div class="cta-box">', html, re.M)
+        if not m:
+            return html
+        i = m.start()
+    i = html.rfind("\n", 0, i) + 1
+    return html[:i] + card + "\n" + html[i:]
 
 
 def diet_direct_html(post: dict, cfg: dict | None = None) -> str:
@@ -124,21 +147,27 @@ def diet_direct_html(post: dict, cfg: dict | None = None) -> str:
         f'style="color:#0c8074;font-weight:600">{p["title"]}</a> &mdash; {p["blurb"]}</li>'
         for p in picks)
     print(f"  diet direct: {', '.join(p['title'] for p in picks)}")
+    review = ""
+    if re.search(r"glp|ozempic|wegovy|mounjaro|zepbound", slug):
+        review = (f'          <p style="margin:.5rem 0 0;font-size:.9rem"><a href="{WS_REVIEW_URL}" style="color:#0c8074">'
+                  'Read our honest review of the bar (free sample review)</a></p>\n')
     return (f'        {DD_START}\n'
             '        <div class="highlight-box ho-partner-dd" style="background:#fff;border-left:4px solid #10b981">\n'
             f'          <p style="margin:0"><strong>{dd.get("heading", "Want a protein shortcut?")}</strong></p>\n'
             f'          <ul>\n{items}\n          </ul>\n'
+            f'{review}'
             f'          <p style="font-size:.8rem;color:#9ca3af;font-weight:400;margin:0">{dd["disclosure"]}</p>\n'
             '        </div>\n'
             f'        {DD_END}\n')
 
 
-def affiliate_html(post: dict) -> str:
-    """Diet Direct card (if any) + Amazon Associates picks (search links + FTC disclosure)."""
+def affiliate_html(post: dict, place: bool = True) -> str:
+    """Amazon Associates picks (search links + FTC disclosure). The Diet Direct card is placed
+    near the top of the body by place_dd() after rendering (see render())."""
     if not AFFILIATES.exists():
         return ""
     cfg = json.loads(AFFILIATES.read_text())
-    return diet_direct_html(post, cfg) + amazon_html(post, cfg)
+    return amazon_html(post, cfg)
 
 
 def amazon_html(post: dict, cfg: dict) -> str:
@@ -257,7 +286,7 @@ def render(post: dict, date: dt.date) -> str:
               .replace("{{BODY}}", body)
               .replace("{{FAQ_HTML}}", faq_html)
               .replace("{{BOTTOM_LINE}}", post["bottom_line"].strip())
-              .replace("{{AFFILIATE}}", affiliate_html(post))
+              .replace("{{AFFILIATE}}", affiliate_html(post, place=False))
               .replace("{{REVIEWED}}", reviewed_html(revs))
               .replace("{{CTA_TITLE}}", post["cta_title"].strip())
               .replace("{{CTA_TEXT}}", post["cta_text"].strip())
@@ -271,6 +300,10 @@ def render(post: dict, date: dt.date) -> str:
     leftover = re.findall(r"\{\{[A-Z_]+\}\}", out)
     if leftover:
         die(f"unfilled placeholders: {leftover}")
+    if AFFILIATES.exists():
+        card = diet_direct_html(post, json.loads(AFFILIATES.read_text()))
+        if card:
+            out = place_dd(out, card)
     return out
 
 
