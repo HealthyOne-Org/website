@@ -1,44 +1,44 @@
 # What works on HealthyOne
 
-Updated 2026-12-13 by hermes-skills `blog_learner.py` (every Sunday) from the last 28 days of PostHog data. Writers: read this before picking an angle or a title. It does not replace BLOG_PIPELINE.md or the content rules.
+Updated 2026-12-20 by hermes-skills `blog_learner.py` (every Sunday) from the last 28 days of PostHog data. Writers: read this before picking an angle or a title. It does not replace BLOG_PIPELINE.md or the content rules.
 
-**Last 28 days:** 436 post visitors (269 from search engines), 9 app taps, 18 affiliate taps. Top sources: $direct 153, www.bing.com 110, search.yahoo.com 53, duckduckgo.com 47, www.google.com 29.
+**Last 28 days:** 401 post visitors (242 from search engines), 9 app taps, 9 affiliate taps. Top sources: $direct 140, www.bing.com 90, search.yahoo.com 45, www.google.com 35, duckduckgo.com 35.
 
 > The DIRECTION 2026-11-30 section of BLOG_PIPELINE.md wins: the GLP-1 food lists are the winners (a plain food list for one drug and situation, a clear search phrase), so about 3 posts in 5 are glp1-lane posts in that shape. Drug names in titles only in glp1 and bridge posts.
 
 ## This week: 3 instructions
 
-1. Create GLP-1 food lists for specific drugs or eating situations, using a title template like "X Food List: What to Eat on [Drug Name] (2026)".
-2. Focus content on practical, protein-first food recommendations, including specific examples, portion sizes, and tips for managing common side effects like nausea.
-3. Integrate affiliate links and opportunities for app taps naturally within food list formats, ensuring they provide value to the reader.
+1. Create food lists and meal plans that explicitly name the GLP-1 drug in the title, like "Zepbound Food List: What to Eat on Tirzepatide".
+2. Ensure all food list posts include practical portion sizes for reduced appetites and specify protein grams per serving, mirroring the 'zepbound-food-list-2026' format.
+3. Integrate the HealthyOne app hand-off naturally within food lists, as seen in 'zepbound-food-list-2026', emphasizing its utility for tracking protein and fiber.
 
 ## Top posts
 
-- **Zepbound Food List 2026: What to Eat on Tirzepatide** (`/blog/zepbound-food-list-2026`, food list, lane refresh, phrase "zepbound food list"): 106 visitors (-45% vs prior 28 d), 87 from search, 4 app taps, 7 affiliate taps, scroll 68%, bounce 87%. Why: This post works because it provides a plain food list for a specific GLP-1 drug, answering a clear search phrase and driving high search traffic and affiliate taps.
-- **The Wegovy Food List: What to Eat (and Avoid) on Semaglutide in 2026** (`/blog/wegovy-food-list-2026`, food list, lane refresh, phrase "wegovy food list"): 60 visitors (-59% vs prior 28 d), 53 from search, 1 app taps, 1 affiliate taps, scroll 77%, bounce 91%. Why: This post works by offering a drug-specific food list that directly answers a clear search query, attracting good visitor numbers and some affiliate taps.
-- **Mounjaro Food List 2026: What to Eat & Avoid** (`/blog/mounjaro-food-list-2026`, food list, lane refresh, phrase "mounjaro food list"): 38 visitors (-30% vs prior 28 d), 26 from search, 1 app taps, 3 affiliate taps, scroll 81%, bounce 85%. Why: This post works due to its clear, drug-specific food list format, which captures search traffic and maintains excellent reader engagement.
-- **GLP-1 Snacks: 25 Snacks That Add Protein Without the Nausea (2026)** (`/blog/glp1-snacks-2026`, food list, phrase "glp-1 snacks"): 26 visitors (+271% vs prior 28 d), 21 from search, 0 app taps, 3 affiliate taps, scroll 63%, bounce 92%. Why: This post works by providing a practical food list for a specific eating situation on GLP-1, attracting search visitors and affiliate taps.
-- **Ozempic vs Wegovy vs Mounjaro vs Zepbound vs the Pills (2026)** (`/blog/glp1-medications-compared-2026`, review, phrase "ozempic vs wegovy"): 17 visitors (+143% vs prior 28 d), 16 from search, 0 app taps, 0 affiliate taps, scroll 77%, bounce 100%. Why: This post works by addressing a common comparison search query about GLP-1 drugs, drawing significant visitor interest.
+- **Zepbound Food List 2026: What to Eat on Tirzepatide** (`/blog/zepbound-food-list-2026`, food list, lane refresh, phrase "zepbound food list"): 89 visitors (-51% vs prior 28 d), 69 from search, 5 app taps, 2 affiliate taps, scroll 65%, bounce 82%. Why: This post works because it is a plain food list for a specific drug, directly answering the clear search phrase 'zepbound food list', and drives app taps.
+- **The Wegovy Food List: What to Eat (and Avoid) on Semaglutide in 2026** (`/blog/wegovy-food-list-2026`, food list, lane refresh, phrase "wegovy food list"): 50 visitors (-59% vs prior 28 d), 44 from search, 0 app taps, 1 affiliate taps, scroll 76%, bounce 89%. Why: This post works because it is a plain food list for a specific drug, directly answering the clear search phrase 'wegovy food list', and has good search traffic.
+- **Mounjaro Food List 2026: What to Eat & Avoid** (`/blog/mounjaro-food-list-2026`, food list, lane refresh, phrase "mounjaro food list"): 34 visitors (-26% vs prior 28 d), 22 from search, 1 app taps, 2 affiliate taps, scroll 76%, bounce 84%. Why: This post works because it is a plain food list for a specific drug, directly answering the clear search phrase 'mounjaro food list', and has good search traffic.
+- **Wegovy Pill Food List: What to Eat and When on Oral Semaglutide (2026)** (`/blog/wegovy-pill-food-list-2026`, food list, phrase "what to eat on wegovy pill"): 12 visitors (+200% vs prior 28 d), 10 from search, 1 app taps, 0 affiliate taps, scroll 70%, bounce 83%. Why: This post works because it is a plain food list for a specific drug and form, directly answering the clear search phrase 'what to eat on wegovy pill', and saw increased visitors.
+- **GLP-1 Snacks: 25 Snacks That Add Protein Without the Nausea (2026)** (`/blog/glp1-snacks-2026`, food list, phrase "glp-1 snacks"): 14 visitors (-18% vs prior 28 d), 12 from search, 0 app taps, 1 affiliate taps, scroll 55%, bounce 94%. Why: This post works because it is a plain food list addressing a specific need (snacks) for GLP-1 users, directly answering the clear search phrase 'glp-1 snacks'.
 
 ## Not working (21+ days old, 2 or fewer visitors)
 
-- `/blog/best-nutrition-apps-busy-parents-2026` (best-app roundup, 0 visitors, published 2026-04-20)
 - `/blog/photo-vs-voice-meal-logging` (article, 0 visitors, published 2026-04-20)
 - `/blog/why-every-nutrition-app-failed-you` (problem → fix, 0 visitors, published 2026-04-20)
 - `/blog/best-meal-planner-app-2026` (best-app roundup, 0 visitors, published 2026-04-21)
+- `/blog/best-diet-tracker-app-2026` (best-app roundup, 0 visitors, published 2026-04-24)
 - `/blog/best-mounjaro-tracker-app-2026` (best-app roundup, 0 visitors, published 2026-04-26)
 
 ## Patterns
 
-- Drug-specific food lists (e.g., "Zepbound Food List") with clear search phrases are highly effective for attracting search traffic and generating affiliate revenue.
-- Practical food lists that address specific eating situations on GLP-1s, like "GLP-1 Snacks," drive engagement by offering actionable, protein-first advice.
-- Content that directly compares named GLP-1 medications satisfies a strong search intent, even without direct app or affiliate taps.
-- Winning posts provide clear, actionable guidance on what to eat and avoid, often including practical portion sizes and considerations for side effects like nausea.
-- By format (visitors / posts with traffic / app taps): food list 259/12/6; meal plan / recipes 48/8/0; best-app roundup 44/14/3; article 32/10/0; review 28/8/0; problem → fix 15/5/0.
-- By lane (visitors / posts / app taps): refresh 204/3/6; (no lane) 172/44/3; eating 43/9/0; glp1 8/3/0; movement 6/1/0; appetite 3/1/0.
-- Title shape: titles that names a list/plan ('List', 'Plan', 'Ideas') average 16 visitors (17 posts) vs 2 without (61).
-- App taps come from: /blog/zepbound-food-list-2026 (4), /blog/wegovy-food-list-2026 (1), /blog/mounjaro-food-list-2026 (1).
+- Drug-specific food lists and meal plans (e.g., Zepbound, Wegovy, Mounjaro) are the strongest performers, bringing almost all search readers.
+- Posts that provide clear, practical food lists for specific situations (e.g., 'what to eat', 'snacks', 'pill') with protein and fiber details perform well.
+- The winning format includes specific drug names in the title and slug, directly matching user search intent for detailed food guidance.
+- Food list posts, especially drug-specific ones, consistently drive app taps and affiliate taps, indicating high user engagement with practical food guidance.
+- By format (visitors / posts with traffic / app taps): food list 225/12/7; article 46/13/0; meal plan / recipes 40/7/0; best-app roundup 38/15/2; review 30/7/0; problem → fix 14/4/0.
+- By lane (visitors / posts / app taps): refresh 173/3/6; (no lane) 149/38/3; eating 42/11/0; glp1 26/6/0; movement 7/1/0; appetite 4/1/0.
+- Title shape: titles that names a list/plan ('List', 'Plan', 'Ideas') average 13 visitors (20 posts) vs 2 without (63).
+- App taps come from: /blog/zepbound-food-list-2026 (5), /blog/mounjaro-food-list-2026 (1), /blog/wegovy-pill-food-list-2026 (1).
 
 ## Queue changes this week
 
-- Added `glp1-lunch-ideas-2026` (glp1), building on `/blog/glp1-snacks-2026`.
+- Added `zepbound-breakfast-ideas-2026` (glp1), building on `/blog/zepbound-food-list-2026`.
