@@ -334,7 +334,7 @@
 
         <div class="callout">
             <h4>The short version</h4>
-            <p>You can read the entire Bible, study any word, and write in the journal without an account and without sending us anything. Your prayer journal never leaves your phone unless you turn on backup. When you record a sermon and save it, the sound is sent to our transcription service and deleted from our servers when the transcript is ready. The only things that reach our servers are the requests you deliberately make &mdash; asking a question, playing narration, saving or importing a sermon &mdash; and anonymous usage analytics.</p>
+            <p>You can read the entire Bible, study any word, and write in the journal without an account and without sending us anything. Your prayer journal never leaves your phone. When you record a sermon and save it, the sound is sent to our servers to be turned into text, and deleted from our servers once the transcript is ready. What reaches our servers is what you ask for &mdash; asking a question, playing narration, saving or importing a sermon &mdash; plus a backup of your sermon notes if you sign in, and anonymous usage analytics.</p>
         </div>
 
         <div class="section">
@@ -343,12 +343,12 @@
             <table class="data-table">
                 <tr><th>What</th><th>Where it lives</th></tr>
                 <tr><td>Your journal &mdash; prayers, vision, prophecy, declarations, revelations, and anything you anchor to a verse</td><td>Device only</td></tr>
-                <tr><td>Short sermon clips (iPhone and iPad) &mdash; brief pieces of a sermon you recorded, around the verses your pastor spoke about</td><td>Device only &mdash; found and cut on your phone, never shared and never backed up. You can turn this off before you save a recording, or remove the clips at any time in Settings &rarr; Privacy</td></tr>
+                <tr><td>Short sermon clips (iPhone and iPad) &mdash; brief pieces of a sermon you recorded, around the verses your pastor spoke about</td><td>Device only &mdash; found and cut on your phone, never shared and never backed up. You can turn this off before you save a recording, or remove the clips at any time in Settings</td></tr>
                 <tr><td>Highlights, bookmarks, notes on verses, and reading position</td><td>Device only</td></tr>
                 <tr><td>The Bible text itself, including Strong&rsquo;s word study</td><td>Bundled in the app &mdash; the reader never touches the network</td></tr>
                 <tr><td>Downloaded chapter audio for offline listening</td><td>Device only</td></tr>
             </table>
-            <p><strong>Microphone.</strong> The app asks for microphone permission so you can record a sermon. When you save the recording, the sound is sent securely to our transcription service to be turned into text, as described in section 2. Nothing is sent until you save.</p>
+            <p><strong>Microphone.</strong> The app asks for microphone permission so you can record a sermon. When you save the recording, the sound is sent securely to be turned into text, as described in section 2. If the app closes before you save, it rescues the recording and sends it the next time you open the app, so your sermon is not lost. If you turn off &ldquo;Use AI services&rdquo; in Settings, recordings are not sent.</p>
         </div>
 
         <div class="section">
@@ -357,7 +357,7 @@
                 <tr><th>Feature</th><th>What is sent</th><th>What is kept</th></tr>
                 <tr><td><strong>Ask</strong> &mdash; a question about a word or a passage</td><td>Your question and the passage it is anchored to</td><td>We keep a usage record (timestamp, a rough category, token counts, and a truncated network address) so we can cap abuse and pay the bill. <strong>We do not store your question text or the answer.</strong></td></tr>
                 <tr><td><strong>Listen</strong> &mdash; narrated scripture</td><td>The scripture text to be spoken</td><td>The generated audio is cached on our servers so the next listener does not pay to regenerate it. Because the text is the same public scripture for everyone, this cache is not personal to you. We log the character count and a one-way hash of your network address to detect runaway cost.</td></tr>
-                <tr><td><strong>Sermon notes</strong> &mdash; from a sermon you record</td><td>The recording, sent when you save it, so it can be transcribed on our servers.</td><td>The recording is deleted from our servers when the transcript is ready. The transcript and generated notes are stored on our servers along with the requesting network address. On your phone, the full recording is removed after transcription. If short clips are on, it stays up to 24 hours at most while the clips are found, and only the clips are kept.</td></tr>
+                <tr><td><strong>Sermon notes</strong> &mdash; from a sermon you record</td><td>The recording, sent when you save it (or the next time you open the app, if it closed before you saved). Our transcription provider, Deepgram, turns it into text.</td><td>The recording is deleted from our servers once the transcript is ready, or if transcription fails. The transcript and generated notes are stored on our servers along with the title and preacher you entered and the requesting network address. If you are signed in, your sermon transcripts and notes are also backed up to your account. This is on by default; you can turn it off in Settings, which deletes that backup. Sound is never part of the backup. On your phone, the full recording is removed once it has been handled. If it could not be sent, it can stay on your phone until the app is able to send it. On iPhone and iPad, if short clips are on, the recording stays on your phone while the clips are found. After that only the clips are kept. If that is not finished within 24 hours, the recording is removed the next time you open the app.</td></tr>
                 <tr><td><strong>Sermon notes</strong> &mdash; from a link you paste</td><td>The link you paste. For a link, the audio is fetched and transcribed on our servers.</td><td>The transcript and generated notes are stored on our servers along with the requesting network address. See retention below.</td></tr>
                 <tr><td><strong>Reading challenges shared by code</strong></td><td>The plan you chose to share</td><td>The shared plan, so whoever you invited can open it</td></tr>
                 <tr><td><strong>Subscriptions</strong></td><td>Purchase receipts, handled by Apple or Google</td><td>Entitlement status and an anonymous subscriber ID</td></tr>
@@ -412,9 +412,9 @@
             <h2><span class="num">6</span> How long we keep things</h2>
             <table class="data-table">
                 <tr><th>What</th><th>Kept for</th></tr>
-                <tr><td>Sermon recordings on our servers</td><td>Only until the transcript is ready, then deleted</td></tr>
-                <tr><td>Short sermon clips on your phone</td><td>Until you delete the sermon, remove the clips, or use Delete my data</td></tr>
-                <tr><td>Sermon transcripts and generated notes</td><td>Until you delete them. You can remove any sermon in the app; ask us and we will delete the server copy.</td></tr>
+                <tr><td>Sermon recordings on our servers</td><td>Deleted once the transcript is ready or transcription fails. If an upload is interrupted, a copy can remain until we clear it; email us and we will delete it</td></tr>
+                <tr><td>Short sermon clips on your iPhone or iPad</td><td>Until you delete the sermon, remove the clips, or use Delete my data</td></tr>
+                <tr><td>Sermon transcripts and generated notes</td><td>Until you delete them. Removing a sermon in the app deletes it from your phone and your account backup. Email us and we will delete the transcript on our servers too.</td></tr>
                 <tr><td>Ask usage records (no question text)</td><td>Rolling, for abuse and cost control</td></tr>
                 <tr><td>Narration usage records (character counts, hashed address)</td><td>Rolling, for cost control</td></tr>
                 <tr><td>Generated narration audio</td><td>Indefinitely &mdash; it is public scripture, identical for every listener, and not linked to you</td></tr>
@@ -425,7 +425,7 @@
 
         <div class="section">
             <h2><span class="num">7</span> Your choices and your rights</h2>
-            <p><strong>Delete everything on this device.</strong> <strong>Settings &rarr; Privacy &rarr; Delete my data</strong> erases the journal, sermons and their clips, highlights, bookmarks, reading history, and challenge progress from your phone, and resets your analytics identity.</p>
+            <p><strong>Delete everything on this device.</strong> <strong>Settings &rarr; Privacy &rarr; Delete my data</strong> erases the journal, sermons (and their clips on iPhone and iPad), highlights, bookmarks, reading history, and challenge progress from your phone, and resets your analytics identity.</p>
             <p><strong>Delete what we hold.</strong> See the <a href="/healthy-faith-account-deletion">Healthy Faith account &amp; data deletion page</a>, or email us. We confirm by email when it is done.</p>
             <p><strong>Turn off analytics.</strong> Settings &rarr; Privacy.</p>
             <p>Depending on where you live you may also have the right to access, correct, or export your data, and to object to processing. Email us and we will honour it &mdash; we do not ask which country you are in first.</p>
