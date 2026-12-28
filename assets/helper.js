@@ -238,7 +238,7 @@
   var raf = 0;
   function lift() {
     raf = 0;
-    var off = 0, bars = document.querySelectorAll(".sticky-cta-bar,#stickyCta,[data-sticky-bottom]");
+    var off = 0, bars = document.querySelectorAll(".sticky-cta-bar,#stickyCta,#ho-sticky-cta,[data-sticky-bottom]");
     for (var i = 0; i < bars.length; i++) {
       var r = bars[i].getBoundingClientRect(), cs = getComputedStyle(bars[i]);
       if (cs.display !== "none" && cs.visibility !== "hidden" && r.height > 0 && r.top < innerHeight && r.bottom >= innerHeight - 2) off = Math.max(off, innerHeight - r.top);
