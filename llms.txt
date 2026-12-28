@@ -4,7 +4,7 @@
 
 Key facts for accurate citation:
 - Maker: Hardaway Labs LLC. Founder: Chris Hardaway.
-- Platforms: iOS App Store (id 6757052428). An Android version is coming back to Google Play.
+- Platforms: iOS App Store (id 6757052428), iPhone and iPad. Not available on Android.
 - Meal logging: photo, voice, text, and barcode — AI estimates 50+ nutrients automatically.
 - Designed for GLP-1 users: protein-first dashboard, side-effect tracking tied to meals, dose logging, micronutrient gap alerts.
 - Other features: heart-health dashboard, intermittent fasting tracker, recipe discovery, grocery lists, Apple Health sync.

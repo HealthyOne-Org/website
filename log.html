@@ -25,11 +25,8 @@
         window.location.href = "https://apps.apple.com/app/healthyone-nutrition-tracker/id6757052428?pt=128318750&ct=web_smslink&mt=8";
       }, 1500);
     } else if (isAndroid) {
+      // Existing Android installs still open; the app is no longer on Google Play
       window.location.href = "healthyone://log";
-      // Fallback to Play Store after 1.5s
-      setTimeout(function() {
-        window.location.href = "https://play.google.com/store/apps/details?id=com.hardawaylabs.healthyone&referrer=utm_source%3Dhealthyoneapp%26utm_medium%3Dweb%26utm_campaign%3Dweb_smslink";
-      }, 1500);
     }
   </script>
 </head>
@@ -38,8 +35,7 @@
   <p>Opening HealthyOne...</p>
   <a class="btn" href="https://apps.apple.com/app/healthyone-nutrition-tracker/id6757052428?pt=128318750&ct=web_smslink&mt=8">Open HealthyOne</a>
   <div class="stores">
-    <a href="https://apps.apple.com/app/healthyone-nutrition-tracker/id6757052428?pt=128318750&ct=web_smslink&mt=8">App Store</a> |
-    <a href="https://play.google.com/store/apps/details?id=com.hardawaylabs.healthyone&referrer=utm_source%3Dhealthyoneapp%26utm_medium%3Dweb%26utm_campaign%3Dweb_smslink">Google Play</a>
+    <a href="https://apps.apple.com/app/healthyone-nutrition-tracker/id6757052428?pt=128318750&ct=web_smslink&mt=8">App Store</a>
   </div>
 </body>
 </html>

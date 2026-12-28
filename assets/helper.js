@@ -28,8 +28,7 @@
 
   var LINKS = {
     healthyone: [
-      ["iPhone", "https://apps.apple.com/us/app/healthyone-nutrition-tracker/id6757052428?pt=128318750&ct=web_helper&mt=8", "healthyone_ios"],
-      ["Android", "https://play.google.com/store/apps/details?id=com.hardawaylabs.healthyone&referrer=utm_source%3Dhealthyoneapp.com%26utm_medium%3Dhelper", "healthyone_android"]
+      ["iPhone", "https://apps.apple.com/us/app/healthyone-nutrition-tracker/id6757052428?pt=128318750&ct=web_helper&mt=8", "healthyone_ios"]
     ],
     faith: [
       ["iPhone", "https://apps.apple.com/us/app/healthy-faith-bible-study/id6781374849?pt=128318750&ct=web_helper&mt=8", "healthyfaith_ios"],
