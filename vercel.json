@@ -48,11 +48,6 @@
       "permanent": true
     },
     {
-      "source": "/blog/bodybuilding-health-plus-glp1-bundles",
-      "destination": "/blog/glp1-medications-compared-2026",
-      "permanent": true
-    },
-    {
       "source": "/blog/_ab_backup_2026-06-10/:path*",
       "destination": "/blog/:path*",
       "permanent": true

@@ -35,6 +35,10 @@ changes they can keep doing for life.
   their doctor.
 - We don't promote prescription services, telehealth companies or
   compounded GLP-1s.
+  One exception (Chris, 2026-12-31): the Bodybuilding Health+ partner card
+  and its review post, as described in BLOG_PIPELINE.md. It says
+  "doctor-guided GLP-1", never names a compounded medicine as a product, and
+  always carries the "compounded, not FDA-approved" disclosure.
 - We never call a GLP-1 "safe", say it has "no side effects", or rank one
   drug as safer or better. Which drug fits someone is their doctor's call.
 
