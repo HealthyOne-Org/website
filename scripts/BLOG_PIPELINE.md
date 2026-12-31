@@ -39,6 +39,14 @@ asked to switch back to the kinds of posts that got readers.
   prescriber"), which drug is better or safer, "safe GLP-1" or "no side effects", compounded GLP-1s,
   telehealth or prescription affiliate cards, supplement-as-drug claims.
 - **CTA:** `glp1` posts may mention HealthyOne's GLP-1 mode.
+- **One exception to "telehealth or prescription affiliate cards" (Chris, 2026-12-31):** the
+  Bodybuilding Health+ card (Katalys program 1584), the `<!-- ho-bb -->` block. It sits only on the
+  Zepbound, Wegovy and Mounjaro food lists and in `/blog/bodybuilding-health-plus-glp1-bundles`.
+  Keep the block exactly as it is when refreshing those pages: its wording, its
+  `sub1=<page slug>` link (that is how Katalys shows which page earned a sale) and its disclosure line
+  ("paid partner", "compounded and not FDA-approved", "refills can cost more"). Do not add it to other
+  pages, do not name the medicines in it, do not add any other telehealth partner, and do not put it
+  on the homepage or near Dr. Christina's name. Everything else in "Still never" stands.
 - **Old GLP-1 winners:** refresh them in place (refresh entries), keeping URL, title and shape.
 - **Schedule (one post a day, Mon–Fri):** Mon = `blog_weekly.py` from the queue; Tue/Thu = TikTok companion
   post; Wed/Fri = the Claude publisher from the queue. So the queue (mostly `glp1`) gets 3 days a week.
