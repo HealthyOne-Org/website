@@ -41,6 +41,9 @@
         .tips .n { font-weight:800; font-size:1.08rem; }
         .tips .d { color:rgba(255,255,255,.75); font-size:.86rem; line-height:1.35; }
         .tips .go { margin-left:auto; flex:none; background:var(--teal); color:var(--ink); font-weight:800; font-size:.8rem; padding:.5rem .8rem; border-radius:10px; white-space:nowrap; }
+        .tips.bar { background:#fff; color:var(--ink); }
+        .tips.bar img { width:64px; height:64px; border-radius:14px; object-fit:cover; flex:none; }
+        .tips.bar .d { color:var(--light); }
         .foot { text-align:center; color:var(--light); font-size:.82rem; margin-top:2rem; }
         .foot a { color:var(--teal-dark); text-decoration:none; font-weight:600; }
         @media (max-width:380px) { .app .d { display:none; } }
@@ -55,6 +58,12 @@
     </div>
 
     <div class="list">
+        <a class="tips bar" id="barLink" rel="sponsored nofollow noopener" href="https://dietdirect.pxf.io/c/7664692/3873036/51854?subId1=bio-page&amp;u=https%3A%2F%2Fwww.dietdirect.com%2Fproducts%2Fprotein-fiber-bars-7ct">
+            <img src="blog/images/wonderslim-protein-fiber-bar-review-2026-mid.jpg" alt="WonderSlim Salted Toffee Pretzel bar, unwrapped">
+            <div><div class="n">The protein bar from the video</div><div class="d">WonderSlim Salted Toffee Pretzel: 15g protein, 7g fiber. Ad: we got a free box and earn a commission if you buy.</div></div>
+            <span class="go">See it</span>
+        </a>
+
         <a class="tips" id="blogLink" href="/blog?utm_source=bio&amp;utm_medium=apps_page">
             <div class="e" aria-hidden="true">🥗</div>
             <div><div class="n">More food tips and recipes</div><div class="d">The full version of today's video, plus food lists and meal ideas. Free to read.</div></div>
@@ -134,6 +143,13 @@
         blogLink.href = '/blog?utm_source=' + encodeURIComponent(cameFrom) + '&utm_medium=bio_page';
         blogLink.addEventListener('click', function(){
             try { posthog.capture('bio_blog_click', {came_from: cameFrom, ref: document.referrer}, {transport: 'sendBeacon'}); } catch(err) {}
+        });
+    }
+    var barLink = document.getElementById('barLink');
+    if (barLink) {
+        barLink.href = barLink.href.replace('subId1=bio-page', 'subId1=bio-' + encodeURIComponent(String(cameFrom).replace(/[^\w-]/g, '').slice(0, 20)));
+        barLink.addEventListener('click', function(){
+            try { posthog.capture('bio_partner_click', {partner: 'dietdirect', came_from: cameFrom}, {transport: 'sendBeacon'}); } catch(err) {}
         });
     }
     document.addEventListener('click', function(e){
