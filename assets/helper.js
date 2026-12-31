@@ -176,7 +176,7 @@
         store("hh_done", "1");
         var r;
         if (c === "Knowing the price") r = [PRICE[CTX]];
-        else if (c === "Android version") r = ["HealthyOne, Healthy Faith, Recipella and Faith Daily Bible are all on Google Play."];
+        else if (c === "Android version") r = ["HealthyOne is on iPhone only right now. Healthy Faith, Recipella and Faith Daily Bible are on both iPhone and Android."];
         else if (c === "Seeing how it works") r = ["The App Store page has screenshots of every screen, and you can ask me anything below."];
         else r = ["Love that! Here's the link."];
         r.push("Anything else you'd like to know? Ask me anything about our apps.");
